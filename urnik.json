@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "U089",
+    "ucilnicaId": "R132",
+    "dan": 1,
+    "zacetek": "08:00",
+    "konec": "09:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U100",
+    "ucilnicaId": "R136",
+    "dan": 1,
+    "zacetek": "08:30",
+    "konec": "09:30",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U166",
+    "ucilnicaId": "S160",
+    "dan": 1,
+    "zacetek": "08:30",
+    "konec": "09:30",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U177",
+    "ucilnicaId": "S164",
+    "dan": 1,
+    "zacetek": "08:30",
+    "konec": "10:00",
+    "predmet": "Projektno delo",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U232",
+    "ucilnicaId": "L184",
+    "dan": 1,
+    "zacetek": "09:00",
+    "konec": "10:30",
+    "predmet": "Matematika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U078",
+    "ucilnicaId": "P128",
+    "dan": 1,
+    "zacetek": "09:00",
+    "konec": "11:00",
+    "predmet": "Fizika",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U144",
+    "ucilnicaId": "S152",
+    "dan": 1,
+    "zacetek": "09:00",
+    "konec": "11:00",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U155",
+    "ucilnicaId": "S156",
+    "dan": 1,
+    "zacetek": "09:00",
+    "konec": "10:00",
+    "predmet": "2D grafika",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U167",
+    "ucilnicaId": "S160",
+    "dan": 1,
+    "zacetek": "09:30",
+    "konec": "11:30",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U101",
+    "ucilnicaId": "R136",
+    "dan": 1,
+    "zacetek": "10:00",
+    "konec": "11:00",
+    "predmet": "Statistika",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U133",
+    "ucilnicaId": "R148",
+    "dan": 1,
+    "zacetek": "10:00",
+    "konec": "11:00",
+    "predmet": "Tipografija",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U178",
+    "ucilnicaId": "S164",
+    "dan": 1,
+    "zacetek": "10:00",
+    "konec": "11:30",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U199",
+    "ucilnicaId": "S172",
+    "dan": 1,
+    "zacetek": "10:00",
+    "konec": "11:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U056",
+    "ucilnicaId": "P120",
+    "dan": 1,
+    "zacetek": "10:30",
+    "konec": "11:30",
+    "predmet": "Multimedija",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U111",
+    "ucilnicaId": "R140",
+    "dan": 1,
+    "zacetek": "10:30",
+    "konec": "12:30",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U034",
+    "ucilnicaId": "P112",
+    "dan": 1,
+    "zacetek": "11:00",
+    "konec": "13:00",
+    "predmet": "XR tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U067",
+    "ucilnicaId": "P124",
+    "dan": 1,
+    "zacetek": "11:00",
+    "konec": "13:00",
+    "predmet": "Algoritmi",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U200",
+    "ucilnicaId": "S172",
+    "dan": 1,
+    "zacetek": "11:00",
+    "konec": "13:00",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U210",
+    "ucilnicaId": "L176",
+    "dan": 1,
+    "zacetek": "11:30",
+    "konec": "13:00",
+    "predmet": "Računalniška grafika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U233",
+    "ucilnicaId": "L184",
+    "dan": 1,
+    "zacetek": "11:30",
+    "konec": "12:30",
+    "predmet": "Projektno delo",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U001",
+    "ucilnicaId": "P100",
+    "dan": 1,
+    "zacetek": "11:30",
+    "konec": "12:30",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U057",
+    "ucilnicaId": "P120",
+    "dan": 1,
+    "zacetek": "11:30",
+    "konec": "13:30",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U079",
+    "ucilnicaId": "P128",
+    "dan": 1,
+    "zacetek": "11:30",
+    "konec": "13:00",
+    "predmet": "Varnost informacij",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U122",
+    "ucilnicaId": "R144",
+    "dan": 1,
+    "zacetek": "11:30",
+    "konec": "13:30",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U188",
+    "ucilnicaId": "S168",
+    "dan": 1,
+    "zacetek": "11:30",
+    "konec": "13:30",
+    "predmet": "3D grafika",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U012",
+    "ucilnicaId": "P104",
+    "dan": 1,
+    "zacetek": "12:00",
+    "konec": "14:00",
+    "predmet": "Matematika",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U023",
+    "ucilnicaId": "P108",
+    "dan": 1,
+    "zacetek": "12:00",
+    "konec": "13:00",
+    "predmet": "Varnost informacij",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U102",
+    "ucilnicaId": "R136",
+    "dan": 1,
+    "zacetek": "12:30",
+    "konec": "14:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U211",
+    "ucilnicaId": "L176",
+    "dan": 1,
+    "zacetek": "13:00",
+    "konec": "14:30",
+    "predmet": "2D grafika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U002",
+    "ucilnicaId": "P100",
+    "dan": 1,
+    "zacetek": "13:00",
+    "konec": "14:00",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U024",
+    "ucilnicaId": "P108",
+    "dan": 1,
+    "zacetek": "13:00",
+    "konec": "15:00",
+    "predmet": "3D grafika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U080",
+    "ucilnicaId": "P128",
+    "dan": 1,
+    "zacetek": "13:00",
+    "konec": "14:30",
+    "predmet": "3D grafika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U112",
+    "ucilnicaId": "R140",
+    "dan": 1,
+    "zacetek": "13:00",
+    "konec": "14:30",
+    "predmet": "Multimedija",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U134",
+    "ucilnicaId": "R148",
+    "dan": 1,
+    "zacetek": "13:00",
+    "konec": "14:00",
+    "predmet": "Fizika",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U045",
+    "ucilnicaId": "P116",
+    "dan": 1,
+    "zacetek": "13:30",
+    "konec": "15:30",
+    "predmet": "Statistika",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U090",
+    "ucilnicaId": "R132",
+    "dan": 1,
+    "zacetek": "13:30",
+    "konec": "14:30",
+    "predmet": "XR tehnologije",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U123",
+    "ucilnicaId": "R144",
+    "dan": 1,
+    "zacetek": "13:30",
+    "konec": "14:30",
+    "predmet": "Algoritmi",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U201",
+    "ucilnicaId": "S172",
+    "dan": 1,
+    "zacetek": "13:30",
+    "konec": "15:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U003",
+    "ucilnicaId": "P100",
+    "dan": 1,
+    "zacetek": "14:00",
+    "konec": "16:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U013",
+    "ucilnicaId": "P104",
+    "dan": 1,
+    "zacetek": "14:00",
+    "konec": "15:00",
+    "predmet": "Projektno delo",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U145",
+    "ucilnicaId": "S152",
+    "dan": 1,
+    "zacetek": "14:00",
+    "konec": "15:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U156",
+    "ucilnicaId": "S156",
+    "dan": 1,
+    "zacetek": "14:00",
+    "konec": "15:30",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U058",
+    "ucilnicaId": "P120",
+    "dan": 1,
+    "zacetek": "14:30",
+    "konec": "16:30",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U189",
+    "ucilnicaId": "S168",
+    "dan": 1,
+    "zacetek": "14:30",
+    "konec": "16:30",
+    "predmet": "Tipografija",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U221",
+    "ucilnicaId": "L180",
+    "dan": 1,
+    "zacetek": "15:00",
+    "konec": "16:00",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U091",
+    "ucilnicaId": "R132",
+    "dan": 1,
+    "zacetek": "15:00",
+    "konec": "16:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U046",
+    "ucilnicaId": "P116",
+    "dan": 1,
+    "zacetek": "15:30",
+    "konec": "16:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U222",
+    "ucilnicaId": "L180",
+    "dan": 1,
+    "zacetek": "16:00",
+    "konec": "18:00",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U035",
+    "ucilnicaId": "P112",
+    "dan": 1,
+    "zacetek": "16:00",
+    "konec": "17:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U068",
+    "ucilnicaId": "P124",
+    "dan": 1,
+    "zacetek": "16:00",
+    "konec": "17:00",
+    "predmet": "Matematika",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U179",
+    "ucilnicaId": "S164",
+    "dan": 1,
+    "zacetek": "16:00",
+    "konec": "17:30",
+    "predmet": "Algoritmi",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U113",
+    "ucilnicaId": "R140",
+    "dan": 1,
+    "zacetek": "16:30",
+    "konec": "18:30",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U234",
+    "ucilnicaId": "L184",
+    "dan": 1,
+    "zacetek": "17:00",
+    "konec": "19:00",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U036",
+    "ucilnicaId": "P112",
+    "dan": 1,
+    "zacetek": "17:00",
+    "konec": "19:00",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U069",
+    "ucilnicaId": "P124",
+    "dan": 1,
+    "zacetek": "17:00",
+    "konec": "19:00",
+    "predmet": "Projektno delo",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U190",
+    "ucilnicaId": "S168",
+    "dan": 1,
+    "zacetek": "17:00",
+    "konec": "18:30",
+    "predmet": "Fizika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U212",
+    "ucilnicaId": "L176",
+    "dan": 1,
+    "zacetek": "17:30",
+    "konec": "19:00",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U014",
+    "ucilnicaId": "P104",
+    "dan": 1,
+    "zacetek": "17:30",
+    "konec": "19:00",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U047",
+    "ucilnicaId": "P116",
+    "dan": 1,
+    "zacetek": "17:30",
+    "konec": "19:00",
+    "predmet": "2D grafika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U124",
+    "ucilnicaId": "R144",
+    "dan": 1,
+    "zacetek": "17:30",
+    "konec": "19:30",
+    "predmet": "Matematika",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U157",
+    "ucilnicaId": "S156",
+    "dan": 1,
+    "zacetek": "17:30",
+    "konec": "19:30",
+    "predmet": "Statistika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U223",
+    "ucilnicaId": "L180",
+    "dan": 1,
+    "zacetek": "18:00",
+    "konec": "19:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U025",
+    "ucilnicaId": "P108",
+    "dan": 1,
+    "zacetek": "18:00",
+    "konec": "19:00",
+    "predmet": "Tipografija",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U135",
+    "ucilnicaId": "R148",
+    "dan": 1,
+    "zacetek": "18:00",
+    "konec": "19:30",
+    "predmet": "Varnost informacij",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U146",
+    "ucilnicaId": "S152",
+    "dan": 1,
+    "zacetek": "18:00",
+    "konec": "20:00",
+    "predmet": "XR tehnologije",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U168",
+    "ucilnicaId": "S160",
+    "dan": 1,
+    "zacetek": "18:00",
+    "konec": "19:30",
+    "predmet": "Multimedija",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U235",
+    "ucilnicaId": "L184",
+    "dan": 2,
+    "zacetek": "08:00",
+    "konec": "09:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U169",
+    "ucilnicaId": "S160",
+    "dan": 2,
+    "zacetek": "08:00",
+    "konec": "09:00",
+    "predmet": "Statistika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U037",
+    "ucilnicaId": "P112",
+    "dan": 2,
+    "zacetek": "08:30",
+    "konec": "10:00",
+    "predmet": "Tipografija",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U026",
+    "ucilnicaId": "P108",
+    "dan": 2,
+    "zacetek": "09:00",
+    "konec": "10:30",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U170",
+    "ucilnicaId": "S160",
+    "dan": 2,
+    "zacetek": "09:00",
+    "konec": "11:00",
+    "predmet": "Računalniška grafika",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U081",
+    "ucilnicaId": "P128",
+    "dan": 2,
+    "zacetek": "09:30",
+    "konec": "11:00",
+    "predmet": "Projektno delo",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U103",
+    "ucilnicaId": "R136",
+    "dan": 2,
+    "zacetek": "09:30",
+    "konec": "10:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U048",
+    "ucilnicaId": "P116",
+    "dan": 2,
+    "zacetek": "10:00",
+    "konec": "12:00",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U070",
+    "ucilnicaId": "P124",
+    "dan": 2,
+    "zacetek": "10:00",
+    "konec": "11:30",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U202",
+    "ucilnicaId": "S172",
+    "dan": 2,
+    "zacetek": "10:00",
+    "konec": "11:30",
+    "predmet": "Fizika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U114",
+    "ucilnicaId": "R140",
+    "dan": 2,
+    "zacetek": "10:30",
+    "konec": "11:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U213",
+    "ucilnicaId": "L176",
+    "dan": 2,
+    "zacetek": "11:00",
+    "konec": "12:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U059",
+    "ucilnicaId": "P120",
+    "dan": 2,
+    "zacetek": "11:00",
+    "konec": "13:00",
+    "predmet": "2D grafika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U038",
+    "ucilnicaId": "P112",
+    "dan": 2,
+    "zacetek": "11:30",
+    "konec": "13:00",
+    "predmet": "Fizika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U147",
+    "ucilnicaId": "S152",
+    "dan": 2,
+    "zacetek": "11:30",
+    "konec": "13:30",
+    "predmet": "Varnost informacij",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U092",
+    "ucilnicaId": "R132",
+    "dan": 2,
+    "zacetek": "12:00",
+    "konec": "13:30",
+    "predmet": "3D grafika",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U125",
+    "ucilnicaId": "R144",
+    "dan": 2,
+    "zacetek": "12:00",
+    "konec": "13:30",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U158",
+    "ucilnicaId": "S156",
+    "dan": 2,
+    "zacetek": "12:00",
+    "konec": "13:30",
+    "predmet": "XR tehnologije",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U236",
+    "ucilnicaId": "L184",
+    "dan": 2,
+    "zacetek": "14:00",
+    "konec": "15:00",
+    "predmet": "Multimedija",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U104",
+    "ucilnicaId": "R136",
+    "dan": 2,
+    "zacetek": "14:00",
+    "konec": "15:00",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U071",
+    "ucilnicaId": "P124",
+    "dan": 2,
+    "zacetek": "14:30",
+    "konec": "16:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U148",
+    "ucilnicaId": "S152",
+    "dan": 2,
+    "zacetek": "14:30",
+    "konec": "16:30",
+    "predmet": "3D grafika",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U224",
+    "ucilnicaId": "L180",
+    "dan": 2,
+    "zacetek": "15:00",
+    "konec": "16:30",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U015",
+    "ucilnicaId": "P104",
+    "dan": 2,
+    "zacetek": "15:00",
+    "konec": "16:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U126",
+    "ucilnicaId": "R144",
+    "dan": 2,
+    "zacetek": "15:00",
+    "konec": "16:30",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U136",
+    "ucilnicaId": "R148",
+    "dan": 2,
+    "zacetek": "15:00",
+    "konec": "17:00",
+    "predmet": "Matematika",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U180",
+    "ucilnicaId": "S164",
+    "dan": 2,
+    "zacetek": "15:00",
+    "konec": "16:00",
+    "predmet": "Multimedija",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U203",
+    "ucilnicaId": "S172",
+    "dan": 2,
+    "zacetek": "15:00",
+    "konec": "17:00",
+    "predmet": "Varnost informacij",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U004",
+    "ucilnicaId": "P100",
+    "dan": 2,
+    "zacetek": "15:30",
+    "konec": "16:30",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U049",
+    "ucilnicaId": "P116",
+    "dan": 2,
+    "zacetek": "15:30",
+    "konec": "17:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U214",
+    "ucilnicaId": "L176",
+    "dan": 2,
+    "zacetek": "16:00",
+    "konec": "18:00",
+    "predmet": "XR tehnologije",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U016",
+    "ucilnicaId": "P104",
+    "dan": 2,
+    "zacetek": "16:00",
+    "konec": "18:00",
+    "predmet": "Multimedija",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U159",
+    "ucilnicaId": "S156",
+    "dan": 2,
+    "zacetek": "16:00",
+    "konec": "17:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U191",
+    "ucilnicaId": "S168",
+    "dan": 2,
+    "zacetek": "16:30",
+    "konec": "18:00",
+    "predmet": "Algoritmi",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U060",
+    "ucilnicaId": "P120",
+    "dan": 2,
+    "zacetek": "17:00",
+    "konec": "19:00",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U225",
+    "ucilnicaId": "L180",
+    "dan": 2,
+    "zacetek": "17:30",
+    "konec": "18:30",
+    "predmet": "Statistika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U082",
+    "ucilnicaId": "P128",
+    "dan": 2,
+    "zacetek": "17:30",
+    "konec": "19:30",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U115",
+    "ucilnicaId": "R140",
+    "dan": 2,
+    "zacetek": "17:30",
+    "konec": "19:30",
+    "predmet": "2D grafika",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U181",
+    "ucilnicaId": "S164",
+    "dan": 2,
+    "zacetek": "17:30",
+    "konec": "19:30",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U005",
+    "ucilnicaId": "P100",
+    "dan": 2,
+    "zacetek": "18:00",
+    "konec": "20:00",
+    "predmet": "Statistika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U027",
+    "ucilnicaId": "P108",
+    "dan": 2,
+    "zacetek": "18:00",
+    "konec": "19:30",
+    "predmet": "Algoritmi",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U093",
+    "ucilnicaId": "R132",
+    "dan": 2,
+    "zacetek": "18:00",
+    "konec": "19:30",
+    "predmet": "Tipografija",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U137",
+    "ucilnicaId": "R148",
+    "dan": 2,
+    "zacetek": "18:00",
+    "konec": "20:00",
+    "predmet": "Projektno delo",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U192",
+    "ucilnicaId": "S168",
+    "dan": 2,
+    "zacetek": "18:00",
+    "konec": "19:30",
+    "predmet": "Matematika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U237",
+    "ucilnicaId": "L184",
+    "dan": 3,
+    "zacetek": "08:00",
+    "konec": "09:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U127",
+    "ucilnicaId": "R144",
+    "dan": 3,
+    "zacetek": "08:00",
+    "konec": "09:00",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U149",
+    "ucilnicaId": "S152",
+    "dan": 3,
+    "zacetek": "08:00",
+    "konec": "10:00",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U017",
+    "ucilnicaId": "P104",
+    "dan": 3,
+    "zacetek": "08:30",
+    "konec": "09:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U061",
+    "ucilnicaId": "P120",
+    "dan": 3,
+    "zacetek": "09:00",
+    "konec": "11:00",
+    "predmet": "XR tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U182",
+    "ucilnicaId": "S164",
+    "dan": 3,
+    "zacetek": "10:00",
+    "konec": "11:00",
+    "predmet": "2D grafika",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U160",
+    "ucilnicaId": "S156",
+    "dan": 3,
+    "zacetek": "11:00",
+    "konec": "12:00",
+    "predmet": "Tipografija",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U204",
+    "ucilnicaId": "S172",
+    "dan": 3,
+    "zacetek": "11:00",
+    "konec": "12:30",
+    "predmet": "Projektno delo",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U215",
+    "ucilnicaId": "L176",
+    "dan": 3,
+    "zacetek": "11:30",
+    "konec": "12:30",
+    "predmet": "3D grafika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U039",
+    "ucilnicaId": "P112",
+    "dan": 3,
+    "zacetek": "12:00",
+    "konec": "13:00",
+    "predmet": "Matematika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U138",
+    "ucilnicaId": "R148",
+    "dan": 3,
+    "zacetek": "12:00",
+    "konec": "13:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U193",
+    "ucilnicaId": "S168",
+    "dan": 3,
+    "zacetek": "13:00",
+    "konec": "14:30",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U006",
+    "ucilnicaId": "P100",
+    "dan": 3,
+    "zacetek": "15:00",
+    "konec": "16:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U028",
+    "ucilnicaId": "P108",
+    "dan": 3,
+    "zacetek": "15:00",
+    "konec": "17:00",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U050",
+    "ucilnicaId": "P116",
+    "dan": 3,
+    "zacetek": "15:00",
+    "konec": "16:30",
+    "predmet": "Varnost informacij",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U116",
+    "ucilnicaId": "R140",
+    "dan": 3,
+    "zacetek": "15:30",
+    "konec": "17:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U226",
+    "ucilnicaId": "L180",
+    "dan": 3,
+    "zacetek": "16:00",
+    "konec": "17:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U072",
+    "ucilnicaId": "P124",
+    "dan": 3,
+    "zacetek": "16:00",
+    "konec": "18:00",
+    "predmet": "Statistika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U094",
+    "ucilnicaId": "R132",
+    "dan": 3,
+    "zacetek": "16:30",
+    "konec": "18:30",
+    "predmet": "Algoritmi",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U083",
+    "ucilnicaId": "P128",
+    "dan": 3,
+    "zacetek": "17:00",
+    "konec": "19:00",
+    "predmet": "Multimedija",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U171",
+    "ucilnicaId": "S160",
+    "dan": 3,
+    "zacetek": "17:00",
+    "konec": "18:30",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U105",
+    "ucilnicaId": "R136",
+    "dan": 3,
+    "zacetek": "17:30",
+    "konec": "19:30",
+    "predmet": "Fizika",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U243",
+    "ucilnicaId": "R136",
+    "dan": 3,
+    "zacetek": "18:00",
+    "konec": "19:00",
+    "predmet": "Praktikum digitalnih sistemov",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U238",
+    "ucilnicaId": "L184",
+    "dan": 4,
+    "zacetek": "08:00",
+    "konec": "10:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U084",
+    "ucilnicaId": "P128",
+    "dan": 4,
+    "zacetek": "08:00",
+    "konec": "09:00",
+    "predmet": "2D grafika",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U007",
+    "ucilnicaId": "P100",
+    "dan": 4,
+    "zacetek": "08:30",
+    "konec": "09:30",
+    "predmet": "Fizika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U029",
+    "ucilnicaId": "P108",
+    "dan": 4,
+    "zacetek": "08:30",
+    "konec": "10:30",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U051",
+    "ucilnicaId": "P116",
+    "dan": 4,
+    "zacetek": "08:30",
+    "konec": "10:00",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U062",
+    "ucilnicaId": "P120",
+    "dan": 4,
+    "zacetek": "08:30",
+    "konec": "10:30",
+    "predmet": "Tipografija",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U161",
+    "ucilnicaId": "S156",
+    "dan": 4,
+    "zacetek": "08:30",
+    "konec": "10:30",
+    "predmet": "Matematika",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U172",
+    "ucilnicaId": "S160",
+    "dan": 4,
+    "zacetek": "08:30",
+    "konec": "09:30",
+    "predmet": "Varnost informacij",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U183",
+    "ucilnicaId": "S164",
+    "dan": 4,
+    "zacetek": "08:30",
+    "konec": "10:00",
+    "predmet": "XR tehnologije",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U085",
+    "ucilnicaId": "P128",
+    "dan": 4,
+    "zacetek": "09:00",
+    "konec": "11:00",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U139",
+    "ucilnicaId": "R148",
+    "dan": 4,
+    "zacetek": "09:00",
+    "konec": "10:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U150",
+    "ucilnicaId": "S152",
+    "dan": 4,
+    "zacetek": "09:00",
+    "konec": "11:00",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U205",
+    "ucilnicaId": "S172",
+    "dan": 4,
+    "zacetek": "09:00",
+    "konec": "10:30",
+    "predmet": "Multimedija",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U095",
+    "ucilnicaId": "R132",
+    "dan": 4,
+    "zacetek": "09:30",
+    "konec": "11:00",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U106",
+    "ucilnicaId": "R136",
+    "dan": 4,
+    "zacetek": "09:30",
+    "konec": "11:30",
+    "predmet": "Projektno delo",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U128",
+    "ucilnicaId": "R144",
+    "dan": 4,
+    "zacetek": "09:30",
+    "konec": "11:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U194",
+    "ucilnicaId": "S168",
+    "dan": 4,
+    "zacetek": "09:30",
+    "konec": "11:00",
+    "predmet": "Statistika",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U216",
+    "ucilnicaId": "L176",
+    "dan": 4,
+    "zacetek": "10:00",
+    "konec": "11:30",
+    "predmet": "Algoritmi",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U008",
+    "ucilnicaId": "P100",
+    "dan": 4,
+    "zacetek": "10:00",
+    "konec": "11:00",
+    "predmet": "Varnost informacij",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U117",
+    "ucilnicaId": "R140",
+    "dan": 4,
+    "zacetek": "10:30",
+    "konec": "12:30",
+    "predmet": "3D grafika",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U052",
+    "ucilnicaId": "P116",
+    "dan": 4,
+    "zacetek": "11:00",
+    "konec": "12:00",
+    "predmet": "Algoritmi",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U086",
+    "ucilnicaId": "P128",
+    "dan": 4,
+    "zacetek": "11:00",
+    "konec": "12:00",
+    "predmet": "Statistika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U140",
+    "ucilnicaId": "R148",
+    "dan": 4,
+    "zacetek": "11:00",
+    "konec": "13:00",
+    "predmet": "2D grafika",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U151",
+    "ucilnicaId": "S152",
+    "dan": 4,
+    "zacetek": "11:30",
+    "konec": "13:00",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U184",
+    "ucilnicaId": "S164",
+    "dan": 4,
+    "zacetek": "11:30",
+    "konec": "13:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U040",
+    "ucilnicaId": "P112",
+    "dan": 4,
+    "zacetek": "12:00",
+    "konec": "13:30",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U096",
+    "ucilnicaId": "R132",
+    "dan": 4,
+    "zacetek": "12:00",
+    "konec": "13:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U129",
+    "ucilnicaId": "R144",
+    "dan": 4,
+    "zacetek": "12:00",
+    "konec": "13:00",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U162",
+    "ucilnicaId": "S156",
+    "dan": 4,
+    "zacetek": "12:00",
+    "konec": "13:00",
+    "predmet": "Projektno delo",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U018",
+    "ucilnicaId": "P104",
+    "dan": 4,
+    "zacetek": "12:30",
+    "konec": "13:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U073",
+    "ucilnicaId": "P124",
+    "dan": 4,
+    "zacetek": "12:30",
+    "konec": "14:30",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U118",
+    "ucilnicaId": "R140",
+    "dan": 4,
+    "zacetek": "12:30",
+    "konec": "13:30",
+    "predmet": "Tipografija",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U030",
+    "ucilnicaId": "P108",
+    "dan": 4,
+    "zacetek": "13:00",
+    "konec": "15:00",
+    "predmet": "Statistika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U019",
+    "ucilnicaId": "P104",
+    "dan": 4,
+    "zacetek": "13:30",
+    "konec": "15:30",
+    "predmet": "XR tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U130",
+    "ucilnicaId": "R144",
+    "dan": 4,
+    "zacetek": "13:30",
+    "konec": "14:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U227",
+    "ucilnicaId": "L180",
+    "dan": 4,
+    "zacetek": "14:00",
+    "konec": "15:30",
+    "predmet": "Fizika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U041",
+    "ucilnicaId": "P112",
+    "dan": 4,
+    "zacetek": "14:00",
+    "konec": "16:00",
+    "predmet": "Multimedija",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U173",
+    "ucilnicaId": "S160",
+    "dan": 4,
+    "zacetek": "14:00",
+    "konec": "16:00",
+    "predmet": "3D grafika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U195",
+    "ucilnicaId": "S168",
+    "dan": 4,
+    "zacetek": "14:00",
+    "konec": "15:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U206",
+    "ucilnicaId": "S172",
+    "dan": 4,
+    "zacetek": "14:00",
+    "konec": "16:00",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U217",
+    "ucilnicaId": "L176",
+    "dan": 4,
+    "zacetek": "14:30",
+    "konec": "16:00",
+    "predmet": "Matematika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U239",
+    "ucilnicaId": "L184",
+    "dan": 4,
+    "zacetek": "14:30",
+    "konec": "15:30",
+    "predmet": "XR tehnologije",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U074",
+    "ucilnicaId": "P124",
+    "dan": 4,
+    "zacetek": "14:30",
+    "konec": "15:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U107",
+    "ucilnicaId": "R136",
+    "dan": 4,
+    "zacetek": "14:30",
+    "konec": "15:30",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U163",
+    "ucilnicaId": "S156",
+    "dan": 4,
+    "zacetek": "14:30",
+    "konec": "16:30",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U063",
+    "ucilnicaId": "P120",
+    "dan": 4,
+    "zacetek": "15:00",
+    "konec": "16:00",
+    "predmet": "Fizika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U240",
+    "ucilnicaId": "L184",
+    "dan": 4,
+    "zacetek": "15:30",
+    "konec": "17:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U009",
+    "ucilnicaId": "P100",
+    "dan": 4,
+    "zacetek": "16:00",
+    "konec": "17:00",
+    "predmet": "3D grafika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U020",
+    "ucilnicaId": "P104",
+    "dan": 4,
+    "zacetek": "16:00",
+    "konec": "17:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U042",
+    "ucilnicaId": "P112",
+    "dan": 4,
+    "zacetek": "16:00",
+    "konec": "17:00",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U196",
+    "ucilnicaId": "S168",
+    "dan": 4,
+    "zacetek": "16:00",
+    "konec": "18:00",
+    "predmet": "2D grafika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U228",
+    "ucilnicaId": "L180",
+    "dan": 4,
+    "zacetek": "16:30",
+    "konec": "17:30",
+    "predmet": "Varnost informacij",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U031",
+    "ucilnicaId": "P108",
+    "dan": 4,
+    "zacetek": "16:30",
+    "konec": "17:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U108",
+    "ucilnicaId": "R136",
+    "dan": 4,
+    "zacetek": "16:30",
+    "konec": "18:00",
+    "predmet": "Algoritmi",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U174",
+    "ucilnicaId": "S160",
+    "dan": 4,
+    "zacetek": "16:30",
+    "konec": "18:00",
+    "predmet": "Tipografija",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U218",
+    "ucilnicaId": "L176",
+    "dan": 4,
+    "zacetek": "17:00",
+    "konec": "18:00",
+    "predmet": "Projektno delo",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U152",
+    "ucilnicaId": "S152",
+    "dan": 4,
+    "zacetek": "17:00",
+    "konec": "18:00",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U207",
+    "ucilnicaId": "S172",
+    "dan": 4,
+    "zacetek": "17:00",
+    "konec": "19:00",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U053",
+    "ucilnicaId": "P116",
+    "dan": 4,
+    "zacetek": "17:30",
+    "konec": "19:00",
+    "predmet": "Matematika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U075",
+    "ucilnicaId": "P124",
+    "dan": 4,
+    "zacetek": "17:30",
+    "konec": "18:30",
+    "predmet": "XR tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U119",
+    "ucilnicaId": "R140",
+    "dan": 4,
+    "zacetek": "17:30",
+    "konec": "19:00",
+    "predmet": "Fizika",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U141",
+    "ucilnicaId": "R148",
+    "dan": 4,
+    "zacetek": "17:30",
+    "konec": "18:30",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U185",
+    "ucilnicaId": "S164",
+    "dan": 4,
+    "zacetek": "17:30",
+    "konec": "19:00",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U229",
+    "ucilnicaId": "L180",
+    "dan": 4,
+    "zacetek": "18:00",
+    "konec": "19:00",
+    "predmet": "3D grafika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U064",
+    "ucilnicaId": "P120",
+    "dan": 4,
+    "zacetek": "18:00",
+    "konec": "19:00",
+    "predmet": "Varnost informacij",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U097",
+    "ucilnicaId": "R132",
+    "dan": 4,
+    "zacetek": "18:00",
+    "konec": "19:00",
+    "predmet": "Multimedija",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U219",
+    "ucilnicaId": "L176",
+    "dan": 5,
+    "zacetek": "08:00",
+    "konec": "09:30",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U054",
+    "ucilnicaId": "P116",
+    "dan": 5,
+    "zacetek": "08:00",
+    "konec": "09:30",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U175",
+    "ucilnicaId": "S160",
+    "dan": 5,
+    "zacetek": "08:30",
+    "konec": "10:00",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U230",
+    "ucilnicaId": "L180",
+    "dan": 5,
+    "zacetek": "09:00",
+    "konec": "10:30",
+    "predmet": "Projektno delo",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U087",
+    "ucilnicaId": "P128",
+    "dan": 5,
+    "zacetek": "09:00",
+    "konec": "10:00",
+    "predmet": "XR tehnologije",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U032",
+    "ucilnicaId": "P108",
+    "dan": 5,
+    "zacetek": "09:30",
+    "konec": "11:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U065",
+    "ucilnicaId": "P120",
+    "dan": 5,
+    "zacetek": "09:30",
+    "konec": "11:30",
+    "predmet": "Matematika",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U076",
+    "ucilnicaId": "P124",
+    "dan": 5,
+    "zacetek": "09:30",
+    "konec": "10:30",
+    "predmet": "Varnost informacij",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U142",
+    "ucilnicaId": "R148",
+    "dan": 5,
+    "zacetek": "09:30",
+    "konec": "10:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U197",
+    "ucilnicaId": "S168",
+    "dan": 5,
+    "zacetek": "09:30",
+    "konec": "11:30",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U208",
+    "ucilnicaId": "S172",
+    "dan": 5,
+    "zacetek": "09:30",
+    "konec": "10:30",
+    "predmet": "2D grafika",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U241",
+    "ucilnicaId": "L184",
+    "dan": 5,
+    "zacetek": "10:00",
+    "konec": "11:30",
+    "predmet": "3D grafika",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U010",
+    "ucilnicaId": "P100",
+    "dan": 5,
+    "zacetek": "10:00",
+    "konec": "11:30",
+    "predmet": "Projektno delo",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U120",
+    "ucilnicaId": "R140",
+    "dan": 5,
+    "zacetek": "10:00",
+    "konec": "12:00",
+    "predmet": "Algoritmi",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U131",
+    "ucilnicaId": "R144",
+    "dan": 5,
+    "zacetek": "10:30",
+    "konec": "12:00",
+    "predmet": "Fizika",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U098",
+    "ucilnicaId": "R132",
+    "dan": 5,
+    "zacetek": "11:00",
+    "konec": "13:00",
+    "predmet": "Statistika",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U109",
+    "ucilnicaId": "R136",
+    "dan": 5,
+    "zacetek": "11:00",
+    "konec": "12:00",
+    "predmet": "Multimedija",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U153",
+    "ucilnicaId": "S152",
+    "dan": 5,
+    "zacetek": "11:00",
+    "konec": "12:30",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U055",
+    "ucilnicaId": "P116",
+    "dan": 5,
+    "zacetek": "11:30",
+    "konec": "13:30",
+    "predmet": "Uporabniška izkušnja",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U164",
+    "ucilnicaId": "S156",
+    "dan": 5,
+    "zacetek": "11:30",
+    "konec": "12:30",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U077",
+    "ucilnicaId": "P124",
+    "dan": 5,
+    "zacetek": "12:00",
+    "konec": "14:00",
+    "predmet": "3D grafika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U021",
+    "ucilnicaId": "P104",
+    "dan": 5,
+    "zacetek": "12:30",
+    "konec": "14:00",
+    "predmet": "3D grafika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U043",
+    "ucilnicaId": "P112",
+    "dan": 5,
+    "zacetek": "13:00",
+    "konec": "14:30",
+    "predmet": "Računalniška grafika",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U143",
+    "ucilnicaId": "R148",
+    "dan": 5,
+    "zacetek": "13:00",
+    "konec": "14:30",
+    "predmet": "XR tehnologije",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U165",
+    "ucilnicaId": "S156",
+    "dan": 5,
+    "zacetek": "13:00",
+    "konec": "14:00",
+    "predmet": "Multimedija",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U154",
+    "ucilnicaId": "S152",
+    "dan": 5,
+    "zacetek": "13:30",
+    "konec": "14:30",
+    "predmet": "Statistika",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 3"
+  },
+  {
+    "id": "U099",
+    "ucilnicaId": "R132",
+    "dan": 5,
+    "zacetek": "14:00",
+    "konec": "16:00",
+    "predmet": "Računalniška grafika",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U132",
+    "ucilnicaId": "R144",
+    "dan": 5,
+    "zacetek": "14:00",
+    "konec": "16:00",
+    "predmet": "Varnost informacij",
+    "vrsta": "vaje",
+    "skupina": "3. letnik / skupina 1"
+  },
+  {
+    "id": "U186",
+    "ucilnicaId": "S164",
+    "dan": 5,
+    "zacetek": "14:00",
+    "konec": "15:30",
+    "predmet": "Tipografija",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U209",
+    "ucilnicaId": "S172",
+    "dan": 5,
+    "zacetek": "14:00",
+    "konec": "15:00",
+    "predmet": "Računalniška omrežja",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 4"
+  },
+  {
+    "id": "U220",
+    "ucilnicaId": "L176",
+    "dan": 5,
+    "zacetek": "14:30",
+    "konec": "16:30",
+    "predmet": "Informacijski sistemi",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U242",
+    "ucilnicaId": "L184",
+    "dan": 5,
+    "zacetek": "14:30",
+    "konec": "16:00",
+    "predmet": "Tipografija",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U033",
+    "ucilnicaId": "P108",
+    "dan": 5,
+    "zacetek": "15:00",
+    "konec": "16:30",
+    "predmet": "Umetna inteligenca",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 4"
+  },
+  {
+    "id": "U198",
+    "ucilnicaId": "S168",
+    "dan": 5,
+    "zacetek": "15:00",
+    "konec": "16:30",
+    "predmet": "Digitalni mediji",
+    "vrsta": "seminar",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U044",
+    "ucilnicaId": "P112",
+    "dan": 5,
+    "zacetek": "15:30",
+    "konec": "16:30",
+    "predmet": "2D grafika",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U231",
+    "ucilnicaId": "L180",
+    "dan": 5,
+    "zacetek": "16:00",
+    "konec": "17:00",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "laboratorijske vaje",
+    "skupina": "3. letnik / skupina 2"
+  },
+  {
+    "id": "U088",
+    "ucilnicaId": "P128",
+    "dan": 5,
+    "zacetek": "16:00",
+    "konec": "18:00",
+    "predmet": "Digitalni mediji",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 1"
+  },
+  {
+    "id": "U110",
+    "ucilnicaId": "R136",
+    "dan": 5,
+    "zacetek": "16:00",
+    "konec": "17:30",
+    "predmet": "Spletne tehnologije",
+    "vrsta": "vaje",
+    "skupina": "1. letnik / skupina 3"
+  },
+  {
+    "id": "U011",
+    "ucilnicaId": "P100",
+    "dan": 5,
+    "zacetek": "16:30",
+    "konec": "18:30",
+    "predmet": "Interaktivni sistemi",
+    "vrsta": "predavanje",
+    "skupina": "1. letnik / skupina 2"
+  },
+  {
+    "id": "U121",
+    "ucilnicaId": "R140",
+    "dan": 5,
+    "zacetek": "17:00",
+    "konec": "18:30",
+    "predmet": "Matematika",
+    "vrsta": "vaje",
+    "skupina": "2. letnik / skupina 4"
+  },
+  {
+    "id": "U066",
+    "ucilnicaId": "P120",
+    "dan": 5,
+    "zacetek": "17:30",
+    "konec": "18:30",
+    "predmet": "Projektno delo",
+    "vrsta": "predavanje",
+    "skupina": "3. letnik / skupina 3"
+  },
+  {
+    "id": "U176",
+    "ucilnicaId": "S160",
+    "dan": 5,
+    "zacetek": "17:30",
+    "konec": "19:00",
+    "predmet": "Algoritmi",
+    "vrsta": "seminar",
+    "skupina": "1. letnik / skupina 1"
+  },
+  {
+    "id": "U187",
+    "ucilnicaId": "S164",
+    "dan": 5,
+    "zacetek": "17:30",
+    "konec": "19:30",
+    "predmet": "Fizika",
+    "vrsta": "seminar",
+    "skupina": "2. letnik / skupina 2"
+  },
+  {
+    "id": "U022",
+    "ucilnicaId": "P104",
+    "dan": 5,
+    "zacetek": "18:00",
+    "konec": "19:00",
+    "predmet": "Tipografija",
+    "vrsta": "predavanje",
+    "skupina": "2. letnik / skupina 3"
+  }
+]

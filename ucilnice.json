@@ -1,0 +1,293 @@
+[
+  {
+    "id": "P100",
+    "naziv": "Predavalnica P100",
+    "stavba": "A",
+    "nadstropje": 0,
+    "kapaciteta": 120,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor",
+      "ozvocenje",
+      "videokonferenca"
+    ]
+  },
+  {
+    "id": "P104",
+    "naziv": "Predavalnica P104",
+    "stavba": "B",
+    "nadstropje": 1,
+    "kapaciteta": 100,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor",
+      "dostopno_gibalno_oviranim"
+    ]
+  },
+  {
+    "id": "P108",
+    "naziv": "Predavalnica P108",
+    "stavba": "C",
+    "nadstropje": 2,
+    "kapaciteta": 90,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor"
+    ]
+  },
+  {
+    "id": "P112",
+    "naziv": "Predavalnica P112",
+    "stavba": "A",
+    "nadstropje": 3,
+    "kapaciteta": 80,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor",
+      "videokonferenca"
+    ]
+  },
+  {
+    "id": "P116",
+    "naziv": "Predavalnica P116",
+    "stavba": "B",
+    "nadstropje": 0,
+    "kapaciteta": 75,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor",
+      "ozvocenje"
+    ]
+  },
+  {
+    "id": "P120",
+    "naziv": "Predavalnica P120",
+    "stavba": "C",
+    "nadstropje": 1,
+    "kapaciteta": 65,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor"
+    ]
+  },
+  {
+    "id": "P124",
+    "naziv": "Predavalnica P124",
+    "stavba": "A",
+    "nadstropje": 2,
+    "kapaciteta": 60,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor",
+      "videokonferenca",
+      "dostopno_gibalno_oviranim"
+    ]
+  },
+  {
+    "id": "P128",
+    "naziv": "Predavalnica P128",
+    "stavba": "B",
+    "nadstropje": 3,
+    "kapaciteta": 55,
+    "tip": "predavalnica",
+    "oprema": [
+      "tabla",
+      "projektor"
+    ]
+  },
+  {
+    "id": "R132",
+    "naziv": "Računalniška učilnica R132",
+    "stavba": "C",
+    "nadstropje": 0,
+    "kapaciteta": 48,
+    "tip": "racunalniska",
+    "oprema": [
+      "racunalniki",
+      "projektor",
+      "tabla",
+      "ozvocenje"
+    ]
+  },
+  {
+    "id": "R136",
+    "naziv": "Računalniška učilnica R136",
+    "stavba": "A",
+    "nadstropje": 1,
+    "kapaciteta": 42,
+    "tip": "racunalniska",
+    "oprema": [
+      "racunalniki",
+      "projektor",
+      "tabla",
+      "videokonferenca"
+    ]
+  },
+  {
+    "id": "R140",
+    "naziv": "Računalniška učilnica R140",
+    "stavba": "B",
+    "nadstropje": 2,
+    "kapaciteta": 36,
+    "tip": "racunalniska",
+    "oprema": [
+      "racunalniki",
+      "projektor",
+      "tabla"
+    ]
+  },
+  {
+    "id": "R144",
+    "naziv": "Računalniška učilnica R144",
+    "stavba": "C",
+    "nadstropje": 3,
+    "kapaciteta": 32,
+    "tip": "racunalniska",
+    "oprema": [
+      "racunalniki",
+      "projektor",
+      "tabla",
+      "dostopno_gibalno_oviranim"
+    ]
+  },
+  {
+    "id": "R148",
+    "naziv": "Računalniška učilnica R148",
+    "stavba": "A",
+    "nadstropje": 0,
+    "kapaciteta": 30,
+    "tip": "racunalniska",
+    "oprema": [
+      "racunalniki",
+      "projektor",
+      "tabla",
+      "ozvocenje",
+      "videokonferenca"
+    ]
+  },
+  {
+    "id": "S152",
+    "naziv": "Seminarska soba S152",
+    "stavba": "B",
+    "nadstropje": 1,
+    "kapaciteta": 28,
+    "tip": "seminarska",
+    "oprema": [
+      "tabla",
+      "zaslon"
+    ]
+  },
+  {
+    "id": "S156",
+    "naziv": "Seminarska soba S156",
+    "stavba": "C",
+    "nadstropje": 2,
+    "kapaciteta": 26,
+    "tip": "seminarska",
+    "oprema": [
+      "tabla",
+      "zaslon"
+    ]
+  },
+  {
+    "id": "S160",
+    "naziv": "Seminarska soba S160",
+    "stavba": "A",
+    "nadstropje": 3,
+    "kapaciteta": 24,
+    "tip": "seminarska",
+    "oprema": [
+      "tabla",
+      "zaslon",
+      "videokonferenca"
+    ]
+  },
+  {
+    "id": "S164",
+    "naziv": "Seminarska soba S164",
+    "stavba": "B",
+    "nadstropje": 0,
+    "kapaciteta": 24,
+    "tip": "seminarska",
+    "oprema": [
+      "tabla",
+      "zaslon",
+      "ozvocenje",
+      "dostopno_gibalno_oviranim"
+    ]
+  },
+  {
+    "id": "S168",
+    "naziv": "Seminarska soba S168",
+    "stavba": "C",
+    "nadstropje": 1,
+    "kapaciteta": 22,
+    "tip": "seminarska",
+    "oprema": [
+      "tabla",
+      "zaslon"
+    ]
+  },
+  {
+    "id": "S172",
+    "naziv": "Seminarska soba S172",
+    "stavba": "A",
+    "nadstropje": 2,
+    "kapaciteta": 20,
+    "tip": "seminarska",
+    "oprema": [
+      "tabla",
+      "zaslon",
+      "videokonferenca"
+    ]
+  },
+  {
+    "id": "L176",
+    "naziv": "Laboratorij L176",
+    "stavba": "B",
+    "nadstropje": 3,
+    "kapaciteta": 18,
+    "tip": "laboratorij",
+    "oprema": [
+      "specializirana_oprema",
+      "projektor",
+      "tabla"
+    ]
+  },
+  {
+    "id": "L180",
+    "naziv": "Laboratorij L180",
+    "stavba": "C",
+    "nadstropje": 0,
+    "kapaciteta": 16,
+    "tip": "laboratorij",
+    "oprema": [
+      "specializirana_oprema",
+      "projektor",
+      "tabla",
+      "ozvocenje"
+    ]
+  },
+  {
+    "id": "L184",
+    "naziv": "Laboratorij L184",
+    "stavba": "A",
+    "nadstropje": 1,
+    "kapaciteta": 14,
+    "tip": "laboratorij",
+    "oprema": [
+      "specializirana_oprema",
+      "projektor",
+      "tabla",
+      "videokonferenca",
+      "dostopno_gibalno_oviranim"
+    ]
+  }
+]
